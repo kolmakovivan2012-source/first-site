@@ -1,0 +1,26 @@
+body {
+    font-family: Arial,  sans-serif; /* Семейство шрифтов */
+    font-size: 25px; /* Размер основного шрифта в <p></p>  */
+    background-color:  #857e7e; /* Цвет фона веб-страницы */
+    color: #000000; /* Цвет основного текста */
+    
+}
+h1 {
+    color: #FFFFFF; /* Цвет заголовка */
+    font-size: 75px; /* Размер шрифта в пунктах */
+    font-family: Georgia, serif; /* Семейство шрифтов */
+}
+
+h1 {
+  animation: front-size-change 3s infinite;
+
+}
+
+@keyframes front-size-change {
+  0%   { font-size: 31px; }
+  50%  { font-size: 30px }
+  100% { font-size: 31px }
+}
+
+h1:hover { animation: color-change 3s infinite; 
+}
